@@ -1,0 +1,20 @@
+internal_event,action,evidence
+0001,no-op,4742
+0002,movement toggle,4744
+0006,factory reset config and remotes,474E
+1001/2001,move up,4768
+1003/2003,move down,4774
+1002/1005/2002/2005/1042/1045/104E/104F,stop,4784/478E/47FC
+1012/2012,go preset,4798
+1004/2004,positive step,47AC
+1006/2006,negative step,47B8
+1019/101A,clear state; no motor action,47CA/47CC
+1020,"save preset, confirmation jog",4838
+1041,alternate positive movement,47CE
+1043,alternate negative movement,47D8
+1044,relative action 12,47E8
+1046,relative action 13,47F2
+105E,"stop, set endpoint 1, jog",4808
+105F,"stop, set endpoint 2, jog",4820
+1060,"toggle direction, jog",484E
+1080-108A/2080-208A,move to (low byte - 0x80)*10 percent,4924

@@ -1,0 +1,15 @@
+PRIVATE/
+private/
+*.bin
+*.elf
+*.hex
+*.zip
+*.partial
+*.log
+*.pcap*
+*.uf2
+*.pyc
+__pycache__/
+.env*
+firmware/
+captures/

@@ -1,0 +1,5 @@
+# Research snapshot — 2026-12-14
+
+Public release prepared from the 2026-12-13 private handoff. Original SHA manifest and private regression were rerun successfully (85 entries, two matching gateway reads, 18 RF and 5 UART fixtures). The public package is not a byte-for-byte copy: proprietary binaries, raw dumps, disassembly listings, extracted literal datasets, private fixtures, photos, historical binary patches, nested archives and vendored third-party code were omitted. Selected analyst maps and prose are retained. The original hook source is historical and non-standalone. The public decoder was adapted from the original algorithm and has synthetic tests; private captures were not published. The adapted decoder also matched the original decoder on all 18 private RF fixtures during packaging. Hardware tools were not retested for this packaging. No support or compatibility guarantee.
+
+MIT is proposed for the independently authored material; by publishing this package the author should confirm that choice and their right to license the included material. No vendor firmware rights are granted by this research snapshot.

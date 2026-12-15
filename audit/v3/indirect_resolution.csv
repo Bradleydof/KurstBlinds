@@ -1,0 +1,67 @@
+site,classification,target_or_constraint,evidence
+0x00CA,constant target,0x22A4,startup literal load before BX/BLX
+0x00F0,constant target,0x15E4,startup literal load before BX/BLX
+0x00F4,constant target,0x00C0,startup literal load before BX/BLX
+0x0178,finite descriptor targets,0x218C;0x219C,"22D8-22F7 scatter records, word +12"
+0x01B6,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x01E4,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x0212,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x0240,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x026E,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x029C,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x02CA,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x02F6,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x0322,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"boot 20000074 + 64*timer + slot, zeroed by scatter init"
+0x0808,null in known initialization,NULL; indirect runtime mutation not excluded,boot flash callback; 11B8 sets r0=0 via 890; 0B2A stores
+0x1194,null in known initialization,NULL; indirect runtime mutation not excluded,boot RAM 20000058 initialized zero; no explicit writer identified
+0x164E,null in known initialization,NULL; indirect runtime mutation not excluded,boot timer0 RAM 20000008
+0x165E,null in known initialization,NULL; indirect runtime mutation not excluded,boot timer1 RAM 2000000C
+0x166E,null in known initialization,NULL; indirect runtime mutation not excluded,boot timer2 RAM 20000010
+0x1C28,configured callback,0x16D8; or null for unconfigured UART,boot UART init 063C/069A-06AC; copied by 1CF0-1D12
+0x1C48,configured callback,0x16DA; or null for unconfigured UART,boot UART init 063C/069A-06AC; copied by 1CF0-1D12
+0x1C68,configured callback,0x1684; or null for unconfigured UART,boot UART init 063C/069A-06AC; copied by 1CF0-1D12
+0x1C86,configured callback,0x17A0; or null for unconfigured UART,boot UART init 063C/069A-06AC; copied by 1CF0-1D12
+0x1CA4,configured callback,0x1878; or null for unconfigured UART,boot UART init 063C/069A-06AC; copied by 1CF0-1D12
+0x1E6E,null in known initialization,NULL; indirect runtime mutation not excluded,boot watchdog callback; 0742 sets null via 1E7C
+0x2006,finite switch targets,See v2 switch_cases.csv,inline offset tables decoded for 15 known call sites
+0x21B8,configured callback,0x2258,1FDE loads 2259 into r2; 21AC copies r2 to r6
+0x2298,image reset vector,0x30D4,current image word at 3004; may differ after update
+0x30CA,constant target,0x97F8,startup literal load before BX/BLX
+0x30E8,constant target,0x7EB4,startup literal load before BX/BLX
+0x30EC,constant target,0x30C0,startup literal load before BX/BLX
+0x321C,finite descriptor targets,0x8DDC;0x8DEC,"9AD0-9AEF scatter records, word +12"
+0x3354,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"app ADC callback table 20000150, within zeroed scatter range; no direct literal setter identified"
+0x337A,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"app ADC callback table 20000150, within zeroed scatter range; no direct literal setter identified"
+0x33A0,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"app ADC callback table 20000150, within zeroed scatter range; no direct literal setter identified"
+0x33C6,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"app ADC callback table 20000150, within zeroed scatter range; no direct literal setter identified"
+0x33EC,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"app ADC callback table 20000150, within zeroed scatter range; no direct literal setter identified"
+0x3412,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,"app ADC callback table 20000150, within zeroed scatter range; no direct literal setter identified"
+0x3706,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x3734,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x3762,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x3790,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x37BE,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x37EC,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x381A,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x3846,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x3872,zero-initialized IRQ callback table,NULL initially; dynamic target not proven,app timer callback table 20000168 +64*timer +slot; init 38F8; no installed non-null callback established
+0x49A8,null in known initialization,NULL; indirect runtime mutation not excluded,app flash callback set null at 64C6 via 4B00
+0x5FAC,configured callback,0x5FB4,4172 -> 6180 -> 620E
+0x63EC,configured callback,0x648C,4146 -> 63F8 -> 6480
+0x8062,configured callback,0x8028,43D8 -> 3BC0 timer callback config
+0x8072,null in known initialization,NULL; indirect runtime mutation not excluded,app timer1 set null via 4420/4444
+0x8082,null in known initialization,NULL; indirect runtime mutation not excluded,app timer2 slot 2000004C initially zero
+0x863C,configured callback,0x80EC; or null for unconfigured UART,application UART init 4458/44B6-44C8; analogous config table
+0x865C,configured callback,0x80EE; or null for unconfigured UART,application UART init 4458/44B6-44C8; analogous config table
+0x867C,configured callback,0x8098; or null for unconfigured UART,application UART init 4458/44B6-44C8; analogous config table
+0x869A,configured callback,0x81B4; or null for unconfigured UART,application UART init 4458/44B6-44C8; analogous config table
+0x86B8,configured callback,0x828C; or null for unconfigured UART,application UART init 4458/44B6-44C8; analogous config table
+0x8882,null in known initialization,NULL; indirect runtime mutation not excluded,app watchdog callback set null in init 4548
+0x8B16,return,saved caller LR,8B02 saves LR; 8B12 pops it into r3
+0x8B36,finite switch targets,See v2 switch_cases.csv,inline offset tables decoded for 15 known call sites
+0x8E10,configured callback,0x9474,8B06 supplies 9475 to formatter 8DFC; propagated callback
+0x8ED6,configured callback,0x9474,8B06 supplies 9475 to formatter 8DFC; propagated callback
+0x8F3A,configured callback,0x9474,8B06 supplies 9475 to formatter 8DFC; propagated callback
+0x9068,configured callback,0x9474,8B06 supplies 9475 to formatter 8DFC; propagated callback
+0x907C,configured callback,0x9474,8B06 supplies 9475 to formatter 8DFC; propagated callback
+0x909A,configured callback,0x9474,8B06 supplies 9475 to formatter 8DFC; propagated callback

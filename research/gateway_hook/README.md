@@ -1,0 +1,3 @@
+# Historical gateway instrumentation (NOT deployment firmware)
+
+The original experiment intercepted the first JSON parse call on a specific BK7231N firmware v2.0.5 build (`oem_bk7231n_smart_ir_rf_pro_ty`). The instrumented gateway emitted RFJSON chunks over UART2, but ordinary blind control and pairing stopped working afterward. Rollback status is unconfirmed. This source is preserved for historical analysis only; the original patch builder, vendor binaries, stock/modified sectors and captures are intentionally excluded. It is not a standalone build or a reliable RF gateway. Addresses in the assembly are specific to the investigated build.

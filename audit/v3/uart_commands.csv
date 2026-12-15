@@ -1,0 +1,49 @@
+class,subcommand,payload,observed_behavior,evidence
+01,01,none,move up (logical direction),4FB0; 6E8C
+01,02,none,move down (logical direction),4FB0; 6E8C
+01,03,none,stop,4FB0; 6E8C
+01,04,u8 percent,move to percentage,4FB0; 6E8C
+01,05,none,step up,4FB0; 6E8C
+01,06,none,step down,4FB0; 6E8C
+01,07,none,toggle movement,4FB0; 6E8C
+01,08,none,alternate up action,4FB0; 6E8C
+01,09,none,alternate down action,4FB0; 6E8C
+01,0A,none,relative positive jog,4FB0; 6E8C
+01,0B,none,relative negative jog,4FB0; 6E8C
+01,0C,none,confirmation jog,4FB0; 6E8C
+01,0D,u32 LE,raw target count,4FB0; 6E8C
+01,0E,none,"no action, report status",4FB0; 6E8C
+01,0F,u8 selector,"selector 1 up, 2 down, 3 preset",4FB0; 6E8C
+01,10,none,directional toggle up,4FB0; 6E8C
+01,11,none,directional toggle down,4FB0; 6E8C
+01,21,u8:1/2/3,store endpoint 1/2 or preset 3; confirmation jog,50E2;66CC;6698
+01,22,u8:0/1/2,set orientation 0/1 or toggle 2; confirmation jog,5110;6530
+01,24,none,clear limits/preset and reset position state; confirmation jog,5122;64F0
+01,41,none,reset config and remote table; confirmation jog,5132;6574;686C
+02,01,none for report,normal status,934C
+02,02,none for report,return-only stub,9260
+02,03,none for report,extended report,9264
+02,04,none for report,64-byte internal report,9430
+03,01,7 bytes; see README,modify persistent config (not query),4F38;68EC
+B1,02,four-byte challenge,"identity/status reply, enter manufacturing mode on match",5192
+B1,A0,none,read manufacturing validity flags,51EA
+B1,A1-A4,none,"marker operations, flash side effects",51FE-5264
+B1,F0,none,ack then reset,5266
+B1,F1,none,toggle RF debug printing,527C;74A4
+B1,11,selector plus u32 LE,"marker operation, ack and reset",52DC
+B1,12,none,return two 16-bit ADC quantities,5366
+B1,13,selector 0-3,"drive specified GPIO combinations, ack selector",5392
+B1,14,none,no-op,530A
+B1,15,u16 LE,"start movement/test, set timing parameter",54AA
+B1,16,u16 LE,"start opposite movement/test, set timing parameter",54E2
+B1,17/18,none,report absolute difference between current and saved count,551C
+B1,19,none,configure GPIO interrupt test; no immediate response,555A
+B1,1B,none,test motion/stop and response,55A4
+B1,1F/3E,none,set active diagnostic selector; 3E controls GPIO,55C8/55CA
+B1,24,selector plus u32 LE,"marker operation, response",530C
+B1,2F,u32 LE at offset 1,"marker verification/operation, ack and reset",5338
+B1,3D,selector 0-3,GPIO read or drive diagnostic,544E
+A1,01,see disassembly,Firmware update/manufacturing: key-gated state change/reset,55E4-570E
+A1,02/03,see disassembly,Firmware update/manufacturing: no-op,55E4-570E
+A1,11,see disassembly,Firmware update/manufacturing: key-gated state change,55E4-570E
+A1,12/13,see disassembly,Firmware update/manufacturing: gated update-related actions,55E4-570E
