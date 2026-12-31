@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "description": "R16 to R17 original extension only; no original application bytes included. Identity normalized to zero for application hashes. Full same-unit dump stays local.",
+  "application_end": 61440,
+  "identity_offset": 41980,
+  "r16_normalized_sha256": "0d451b85ba659b503d830c0a30996c92e659a8caf47c67b5495643d9197e570f",
+  "r17_normalized_sha256": "e96bbf44d9869c43c52347705cb19576c53112a8fd289a9a34a0e3f2321e7b76",
+  "extension_sha256": "78030eee0d9d422d6cc20f0f78d763b79666d352a78785e0f31a666a67a949ce",
+  "extension_bytes": 1826,
+  "extension_offset": 53760,
+  "extension_capacity": 2048,
+  "changed_sector_order": [
+    53760,
+    54272,
+    54784,
+    55296,
+    16384,
+    24576,
+    30720,
+    38400,
+    42496,
+    43520,
+    44544,
+    45056,
+    45568
+  ],
+  "edits": [
+    {
+      "offset": 38908,
+      "description": "init16",
+      "replacement": "03f03afd"
+    },
+    {
+      "offset": 42736,
+      "description": "cadence16",
+      "replacement": "02f058ff"
+    },
+    {
+      "offset": 42854,
+      "description": "cadence16",
+      "replacement": "02f01dff"
+    },
+    {
+      "offset": 45804,
+      "description": "packet16",
+      "replacement": "02f034f9"
+    },
+    {
+      "offset": 30776,
+      "description": "sleep16",
+      "replacement": "05f0d2fd"
+    },
+    {
+      "offset": 24742,
+      "description": "wake_check",
+      "replacement": "07f05bf9"
+    },
+    {
+      "offset": 16820,
+      "description": "lp_irq",
+      "replacement": "b9d20000"
+    },
+    {
+      "offset": 45418,
+      "description": "bounded inactive DMA count-only residue",
+      "replacement": "02f0c7fb002bf5d1ede7c046"
+    },
+    {
+      "offset": 44624,
+      "description": "pre-warmup failure cooldown gate",
+      "replacement": "02f0d6f9"
+    },
+    {
+      "offset": 45512,
+      "description": "TIM2 ARR: 799 -> 1599",
+      "replacement": "02f0a7fb"
+    },
+    {
+      "offset": 45522,
+      "description": "TIM2 CCR0A: 400 -> 800",
+      "replacement": "c8239b00c046"
+    },
+    {
+      "offset": 43672,
+      "description": "DMA active completion timeout: 64 -> 160 ticks",
+      "replacement": "a023"
+    },
+    {
+      "offset": 43676,
+      "description": "DMA active completion timeout: 40 -> 160 ticks",
+      "replacement": "a023"
+    }
+  ]
+}

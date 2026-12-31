@@ -19,6 +19,6 @@ Supported stock application SHA256 (0000–EFFF):
 
 DMA ownership helper recognizes inactive count residue 0–529 only with zero companion configuration/source/destination. It does not forcibly acquire active channels. Retry cooldown 11/22/66 seconds; native motor safety and F1 RX retained. TIM2 nominal 16 MHz ARR=1599 and compare=800; active completion timeout 160 native ticks. R17 changes 13 sectors relative to R16. Both development units installed; scope observed clean 100 us preamble. Transient TX disappearance and recovery remain under investigation.
 
-This directory is a source/research publication, not a turnkey installer. Historical patch bytes and flash writer are withheld pending provenance review. Never use an incomplete code subset as a flash image. Generic stock-to-production installation has not been independently hardware-qualified.
+[Original extension source, five host-test suites, an independently compiled R17 scheduler and exact offline R16-to-R17 reconstruction](source/README.md) are available. The original factory application, historical unclear-provenance patch bytes and flash writer remain withheld. This is not a stock-to-production installer; never use the independent extension alone as a flash image. Offline reconstruction does not perform hardware writes. Generic stock-to-production installation has not been independently hardware-qualified.
 
 See [protocol](../docs/RF100.md), [remote RE](../docs/REMOTE-RE02.md), and [historical GreatFET read notes](../tools/greatfet/README.md).

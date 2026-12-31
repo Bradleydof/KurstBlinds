@@ -8,7 +8,7 @@ Independent reverse engineering and local-control development for the AC1109/M10
 
 Two development blinds have been modified and operated with the original physical remote and independent local controllers. The blind firmware adds real position and battery telemetry, configuration administration and calibrated targeting while retaining native motor protection. The R67 gateway engineering build provides a local browser interface, MQTT and Home Assistant cover discovery.
 
-**The R67 gateway source-only local build kit is available:** [download it here](gateway/KurstBlinds_R67_Source_Kit.zip). It includes original KurstBlinds code, hash-locked integration recipes, host tests and local build tools; obtain pinned third-party dependencies from their original sources. A fresh full target build has not been verified. No linked firmware image is distributed. The blind-side R17 installer remains withheld pending provenance review. The project does not include an MC reference driver or private MC firmware.
+**The R67 gateway source-only local build kit is available:** [download it here](gateway/KurstBlinds_R67_Source_Kit.zip). It includes original KurstBlinds code, hash-locked integration recipes, host tests and local build tools; obtain pinned third-party dependencies from their original sources. A fresh full target build has not been verified. No linked firmware image is distributed. The original [blind R14a–R17 extension source, tests and offline R16-to-R17 reconstruction](blind/source/README.md) is available; a turnkey stock-to-R17 installer is still withheld due to historical patch and flash-writer provenance. The project does not include an MC reference driver or private MC firmware.
 
 ## Start here
 
@@ -52,7 +52,7 @@ Both development blinds were installed and operated. R17's nominal 100 microseco
 
 ## Distribution and safety
 
-We do not redistribute material where redistribution rights are uncertain. Obtain manufacturer SDKs, toolchains and upstream packages directly from their original sources using [the dependency list](gateway/BUILD.md). Factory firmware dumps, embedded keys, private identifiers, private logs and unclear-provenance patch/SDK material remain excluded. The R67 source kit supplies the integration recipes needed in addition to upstream dependencies. The R17 blind installer and complete linked R67 firmware are not redistributed.
+We do not redistribute material where redistribution rights are uncertain. Obtain manufacturer SDKs, toolchains and upstream packages directly from their original sources using [the dependency list](gateway/BUILD.md). Factory firmware dumps, embedded keys, private identifiers, private logs and unclear-provenance patch/SDK material remain excluded. The R67 source kit supplies the integration recipes needed in addition to upstream dependencies. No combined blind application, stock-to-R17 installer or complete linked R67 firmware is redistributed.
 
 Use equipment you own or are authorized to modify. Keep a verified same-unit stock backup; preserve native pairing, calibration, freshness records and independent motor protections. Isolate the motor before programming. Do not expose the local gateway console or RF laboratory to the internet. No support promise, universal compatibility, factory safety or RF certification is implied.
 
